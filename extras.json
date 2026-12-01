@@ -1,17 +1,17 @@
 {
- "date": "2026-11-30",
- "nbe": {"USD":161.4971},
- "nbeFrom": "NBE indicative (bina.et, 30 Nov 2026)",
+ "date": "2026-12-01",
+ "nbe": {"USD":161.4631},
+ "nbeFrom": "NBE indicative via bina.et (1 Dec 2026)",
  "quotes": {
   "ammann": {
-   "rates": {"USD": {"buy": 183, "sell": 186.66}, "EUR": {"buy": 198, "sell": 201.96}, "GBP": {"buy": 237, "sell": 241.74}, "CHF": {"buy": 214, "sell": 218.28}, "CAD": {"buy": 124, "sell": 126.48}, "AED": {"buy": 50, "sell": 51}, "SAR": {"buy": 48, "sell": 48.96}, "CNY": {"buy": 26, "sell": 26.52}},
-   "source": "ammannforexbureau.com, Beherawi branch (rates effective 30 Nov)",
-   "updatedAt": "2026-11-30T10:00:00+03:00"
+   "rates": {"USD": {"buy": 183.5, "sell": 187.17}, "EUR": {"buy": 199, "sell": 202.98}, "GBP": {"buy": 237, "sell": 241.74}, "CHF": {"buy": 214, "sell": 218.28}, "CAD": {"buy": 124, "sell": 126.48}, "AED": {"buy": 50, "sell": 51}, "SAR": {"buy": 48, "sell": 48.96}, "CNY": {"buy": 26, "sell": 26.52}},
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 1 Dec)",
+   "updatedAt": "2026-12-01T09:50:00+03:00"
   },
   "ethio": {
-   "rates": {"USD": {"buy": 183, "sell": 186.2025}, "GBP": {"buy": 238, "sell": 242.522}, "EUR": {"buy": 198, "sell": 201.564}, "CHF": {"buy": 212.0976, "sell": 216.1275}, "CAD": {"buy": 124.5, "sell": 126.8655}, "AED": {"buy": 49.2053, "sell": 50.1402}, "SAR": {"buy": 48.0675, "sell": 48.9808}, "CNY": {"buy": 26.4897, "sell": 26.993}},
-   "source": "@Ethioforexrate on X (rate card, 30 Nov 5:30 AM)",
-   "updatedAt": "2026-11-30T05:30:00+03:00"
+   "rates": {"USD": {"buy": 183, "sell": 186.2025}, "GBP": {"buy": 239, "sell": 243.541}, "EUR": {"buy": 198, "sell": 201.564}, "CHF": {"buy": 212.0976, "sell": 216.1275}, "CAD": {"buy": 124.5, "sell": 126.8655}, "AED": {"buy": 49.2587, "sell": 50.1946}, "SAR": {"buy": 48.0976, "sell": 49.0115}, "CNY": {"buy": 26.5243, "sell": 27.0283}},
+   "source": "@Ethioforexrate on X (rate card, 1 Dec 5:30 AM)",
+   "updatedAt": "2026-12-01T05:30:00+03:00"
   }
  }
 }
