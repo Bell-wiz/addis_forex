@@ -251,6 +251,8 @@ function merge(readings, skip) {
 
   const nbeDate = readings.nbeDate || readings.date;
   const nbeStale = nbeDate !== readings.date;
+  // A fresh NBE read replaces a day that so far only had stale NBE figures (e.g. a late-night run).
+  if (readings.nbe && !nbeStale && /STALE/.test(day.nbeSource || '')) { day.nbe = {}; day.nbeSource = ''; }
   const hadFreshNbe = Object.keys(day.nbe).length && !/STALE/.test(day.nbeSource || '');
   if (readings.nbe && !(nbeStale && hadFreshNbe)) {
     Object.assign(day.nbe, readings.nbe);
@@ -291,7 +293,8 @@ if (cmd === 'read') {
 } else if (cmd === 'done-today') {
   // exit 0 when today's entry already has the job's own NBE read
   const d = (JSON.parse(readFileSync('rates.json', 'utf8')).days || []).find(x => x.date === TODAY);
-  process.exit(d && /api\.nbe\.gov\.et/.test(d.nbeSource || '') ? 0 : 1);
+  // and that read was for today (a late-night run can leave yesterday's NBE marked STALE)
+  process.exit(d && /api\.nbe\.gov\.et/.test(d.nbeSource || '') && !/STALE: NBE daily/.test(d.nbeSource || '') ? 0 : 1);
 } else {
   console.error('usage: update-rates.mjs read | merge <readings.json> | extras <extras.json> | done-today');
   process.exit(2);
