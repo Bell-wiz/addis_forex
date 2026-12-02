@@ -14,6 +14,44 @@
    },
    "nbeSource": "NBE daily indicative rates for 2 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED; GBP, SAR, CNY, CAD, CHF for 2 Dec from bina.et's copy of the NBE table",
    "quotes": {
+    "ammann": {
+     "rates": {
+      "AED": {
+       "buy": 50,
+       "sell": 51
+      },
+      "CAD": {
+       "buy": 124,
+       "sell": 126.48
+      },
+      "CHF": {
+       "buy": 214,
+       "sell": 218.28
+      },
+      "CNY": {
+       "buy": 26,
+       "sell": 26.52
+      },
+      "EUR": {
+       "buy": 199,
+       "sell": 202.98
+      },
+      "GBP": {
+       "buy": 238,
+       "sell": 242.76
+      },
+      "SAR": {
+       "buy": 48,
+       "sell": 48.96
+      },
+      "USD": {
+       "buy": 184,
+       "sell": 187.68
+      }
+     },
+     "source": "ammannforexbureau.com, Beherawi branch (rates effective 2 Dec)",
+     "updatedAt": "2026-12-02T10:00:00+03:00"
+    },
     "dbh": {
      "rates": {
       "AED": {
@@ -51,6 +89,44 @@
      },
      "source": "dbhforex.com, Main branch (site: last updated 2 Dec)",
      "updatedAt": "2026-12-02T05:09:00+03:00"
+    },
+    "ethio": {
+     "rates": {
+      "AED": {
+       "buy": 49.3432,
+       "sell": 50.2807
+      },
+      "CAD": {
+       "buy": 124.5,
+       "sell": 126.8655
+      },
+      "CHF": {
+       "buy": 213.5463,
+       "sell": 217.6037
+      },
+      "CNY": {
+       "buy": 26.5965,
+       "sell": 27.1019
+      },
+      "EUR": {
+       "buy": 198,
+       "sell": 201.564
+      },
+      "GBP": {
+       "buy": 239,
+       "sell": 243.541
+      },
+      "SAR": {
+       "buy": 48.0976,
+       "sell": 49.0115
+      },
+      "USD": {
+       "buy": 184,
+       "sell": 187.22
+      }
+     },
+     "source": "@Ethioforexrate on X (rate card, 2 Dec 5:06 AM)",
+     "updatedAt": "2026-12-02T05:06:00+03:00"
     },
     "global": {
      "rates": {
