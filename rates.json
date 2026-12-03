@@ -1,6 +1,91 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "nbe": {
+    "USD": 161.4554
+   },
+   "nbeSource": "USD for 3 Dec from NBE indicative via bina.et",
+   "quotes": {
+    "ammann": {
+     "rates": {
+      "AED": {
+       "buy": 50,
+       "sell": 51
+      },
+      "CAD": {
+       "buy": 124,
+       "sell": 126.48
+      },
+      "CHF": {
+       "buy": 214,
+       "sell": 218.28
+      },
+      "CNY": {
+       "buy": 26,
+       "sell": 26.52
+      },
+      "EUR": {
+       "buy": 199,
+       "sell": 202.98
+      },
+      "GBP": {
+       "buy": 237,
+       "sell": 241.74
+      },
+      "SAR": {
+       "buy": 48,
+       "sell": 48.96
+      },
+      "USD": {
+       "buy": 184,
+       "sell": 187.68
+      }
+     },
+     "source": "ammannforexbureau.com, Beherawi branch (rates effective 3 Dec)",
+     "updatedAt": "2026-12-03T09:52:00+03:00"
+    },
+    "ethio": {
+     "rates": {
+      "AED": {
+       "buy": 49.4325,
+       "sell": 50.3717
+      },
+      "CAD": {
+       "buy": 124.5,
+       "sell": 126.8655
+      },
+      "CHF": {
+       "buy": 213.6543,
+       "sell": 217.7137
+      },
+      "CNY": {
+       "buy": 26.5965,
+       "sell": 27.1019
+      },
+      "EUR": {
+       "buy": 199,
+       "sell": 202.582
+      },
+      "GBP": {
+       "buy": 239,
+       "sell": 243.541
+      },
+      "SAR": {
+       "buy": 48.1564,
+       "sell": 49.0714
+      },
+      "USD": {
+       "buy": 184,
+       "sell": 187.22
+      }
+     },
+     "source": "@Ethioforexrate on X (rate card, 3 Dec 6:21 AM)",
+     "updatedAt": "2026-12-03T06:21:00+03:00"
+    }
+   }
+  },
+  {
    "date": "2026-12-02",
    "nbe": {
     "AED": 44.1316,
