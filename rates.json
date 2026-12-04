@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 4 Dec)",
-     "updatedAt": "2026-12-04T09:51:00+03:00"
+     "updatedAt": "2026-12-04T17:44:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -146,6 +146,10 @@
        "buy": 26,
        "sell": 26.52
       },
+      "EUR": {
+       "buy": 195,
+       "sell": 198.9
+      },
       "GBP": {
        "buy": 238,
        "sell": 242.76
@@ -160,7 +164,7 @@
       }
      },
      "source": "globalforexet.com (applicable 4 Dec; selling excl. 2% fee + VAT)",
-     "updatedAt": "2026-12-04T09:51:00+03:00"
+     "updatedAt": "2026-12-04T17:44:00+03:00"
     },
     "haron": {
      "rates": {
@@ -236,7 +240,7 @@
       }
      },
      "source": "roohaforex.net (applicable 4 Dec; selling excl. 0.5% fee)",
-     "updatedAt": "2026-12-04T09:51:00+03:00"
+     "updatedAt": "2026-12-04T17:44:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,7 +274,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 4 Dec)",
-     "updatedAt": "2026-12-04T09:51:00+03:00"
+     "updatedAt": "2026-12-04T17:44:00+03:00"
     },
     "walia": {
      "rates": {
@@ -282,6 +286,14 @@
        "buy": 125,
        "sell": 127.5
       },
+      "CHF": {
+       "buy": 215,
+       "sell": 219.3
+      },
+      "CNY": {
+       "buy": 27,
+       "sell": 27.54
+      },
       "EUR": {
        "buy": 199,
        "sell": 202.98
@@ -290,13 +302,17 @@
        "buy": 239,
        "sell": 243.78
       },
+      "SAR": {
+       "buy": 48.5,
+       "sell": 49.47
+      },
       "USD": {
        "buy": 185,
        "sell": 188.7
       }
      },
      "source": "waliaforexet.com, Head Office (effective 4 Dec; 1.23% service charge not included)",
-     "updatedAt": "2026-12-04T09:51:00+03:00"
+     "updatedAt": "2026-12-04T17:44:00+03:00"
     }
    }
   },
