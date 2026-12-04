@@ -3,9 +3,16 @@
   {
    "date": "2026-12-04",
    "nbe": {
+    "AED": 44.1891,
+    "CAD": 113.7015,
+    "CHF": 190.8709,
+    "CNY": 24.3672,
+    "EUR": 175.5248,
+    "GBP": 210.5973,
+    "SAR": 43.2367,
     "USD": 161.4901
    },
-   "nbeSource": "USD for 4 Dec from NBE indicative rates (4 Dec 2026) via bina.et",
+   "nbeSource": "USD for 4 Dec from NBE indicative rates (4 Dec 2026) via bina.et; NBE daily indicative rates for 4 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED; GBP, SAR, CNY, CAD, CHF for 4 Dec from bina.et's copy of the NBE table",
    "quotes": {
     "ammann": {
      "rates": {
@@ -45,6 +52,44 @@
      "source": "ammannforexbureau.com, Beherawi branch (rates effective 4 Dec)",
      "updatedAt": "2026-12-04T09:49:00+03:00"
     },
+    "dbh": {
+     "rates": {
+      "AED": {
+       "buy": 49.2501,
+       "sell": 50.2351
+      },
+      "CAD": {
+       "buy": 122.1201,
+       "sell": 124.5625
+      },
+      "CHF": {
+       "buy": 214.7501,
+       "sell": 219.0451
+      },
+      "CNY": {
+       "buy": 26.0501,
+       "sell": 26.5711
+      },
+      "EUR": {
+       "buy": 199.4167,
+       "sell": 203.405
+      },
+      "GBP": {
+       "buy": 234.7101,
+       "sell": 239.4043
+      },
+      "SAR": {
+       "buy": 47.7511,
+       "sell": 48.7061
+      },
+      "USD": {
+       "buy": 183.2778,
+       "sell": 186.9434
+      }
+     },
+     "source": "dbhforex.com, Main branch (site: last updated 4 Dec)",
+     "updatedAt": "2026-12-04T09:51:00+03:00"
+    },
     "ethio": {
      "rates": {
       "AED": {
@@ -82,6 +127,176 @@
      },
      "source": "@Ethioforexrate on X (rate card, 4 Dec 4:49 AM)",
      "updatedAt": "2026-12-04T04:49:00+03:00"
+    },
+    "global": {
+     "rates": {
+      "AED": {
+       "buy": 49.25,
+       "sell": 50.235
+      },
+      "CAD": {
+       "buy": 124,
+       "sell": 126.48
+      },
+      "CHF": {
+       "buy": 212,
+       "sell": 216.24
+      },
+      "CNY": {
+       "buy": 26,
+       "sell": 26.52
+      },
+      "GBP": {
+       "buy": 238,
+       "sell": 242.76
+      },
+      "SAR": {
+       "buy": 48,
+       "sell": 48.96
+      },
+      "USD": {
+       "buy": 184.5,
+       "sell": 188.19
+      }
+     },
+     "source": "globalforexet.com (applicable 4 Dec; selling excl. 2% fee + VAT)",
+     "updatedAt": "2026-12-04T09:51:00+03:00"
+    },
+    "haron": {
+     "rates": {
+      "AED": {
+       "buy": 49.5,
+       "sell": 50.49
+      },
+      "CAD": {
+       "buy": 124,
+       "sell": 126.48
+      },
+      "CHF": {
+       "buy": 216,
+       "sell": 220.32
+      },
+      "CNY": {
+       "buy": 26.5,
+       "sell": 27.03
+      },
+      "EUR": {
+       "buy": 200,
+       "sell": 204
+      },
+      "GBP": {
+       "buy": 237,
+       "sell": 241.74
+      },
+      "SAR": {
+       "buy": 47.5,
+       "sell": 48.45
+      },
+      "USD": {
+       "buy": 184,
+       "sell": 187.68
+      }
+     },
+     "source": "haronforex.com (last updated 4 Dec 09:29)",
+     "updatedAt": "2026-12-04T09:29:16+03:00"
+    },
+    "rooha": {
+     "rates": {
+      "AED": {
+       "buy": 49.55,
+       "sell": 50.541
+      },
+      "CAD": {
+       "buy": 124.53,
+       "sell": 127.0206
+      },
+      "CHF": {
+       "buy": 213.7,
+       "sell": 217.974
+      },
+      "CNY": {
+       "buy": 26.36,
+       "sell": 26.8872
+      },
+      "EUR": {
+       "buy": 199.11,
+       "sell": 203.0922
+      },
+      "GBP": {
+       "buy": 239.21,
+       "sell": 243.9942
+      },
+      "SAR": {
+       "buy": 48.22,
+       "sell": 49.1844
+      },
+      "USD": {
+       "buy": 184.52,
+       "sell": 188.2104
+      }
+     },
+     "source": "roohaforex.net (applicable 4 Dec; selling excl. 0.5% fee)",
+     "updatedAt": "2026-12-04T09:51:00+03:00"
+    },
+    "taypay": {
+     "rates": {
+      "AED": {
+       "buy": 48.9999,
+       "sell": 49.9799
+      },
+      "CHF": {
+       "buy": 214.9999,
+       "sell": 219.2999
+      },
+      "CNY": {
+       "buy": 25.9999,
+       "sell": 26.5199
+      },
+      "EUR": {
+       "buy": 198.9999,
+       "sell": 202.9799
+      },
+      "GBP": {
+       "buy": 236.9999,
+       "sell": 241.7399
+      },
+      "SAR": {
+       "buy": 46.9999,
+       "sell": 47.9399
+      },
+      "USD": {
+       "buy": 183.9998,
+       "sell": 187.6798
+      }
+     },
+     "source": "taypayforexbureau.com (undated; read 4 Dec)",
+     "updatedAt": "2026-12-04T09:51:00+03:00"
+    },
+    "walia": {
+     "rates": {
+      "AED": {
+       "buy": 49.5,
+       "sell": 50.49
+      },
+      "CAD": {
+       "buy": 125,
+       "sell": 127.5
+      },
+      "EUR": {
+       "buy": 199,
+       "sell": 202.98
+      },
+      "GBP": {
+       "buy": 239,
+       "sell": 243.78
+      },
+      "USD": {
+       "buy": 185,
+       "sell": 188.7
+      }
+     },
+     "source": "waliaforexet.com, Head Office (effective 4 Dec; 1.23% service charge not included)",
+     "updatedAt": "2026-12-04T09:51:00+03:00"
     }
    }
   },
