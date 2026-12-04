@@ -1,9 +1,9 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "nbe": {
-  "USD": 161.4554
+  "USD": 161.4901
  },
- "nbeFrom": "NBE indicative via bina.et",
+ "nbeFrom": "NBE indicative rates (4 Dec 2026) via bina.et",
  "quotes": {
   "ammann": {
    "rates": {
@@ -40,14 +40,14 @@
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com, Beherawi branch (rates effective 3 Dec)",
-   "updatedAt": "2026-12-03T09:52:00+03:00"
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 4 Dec)",
+   "updatedAt": "2026-12-04T09:49:00+03:00"
   },
   "ethio": {
    "rates": {
     "USD": {
-     "buy": 184,
-     "sell": 187.22
+     "buy": 185,
+     "sell": 188.2375
     },
     "GBP": {
      "buy": 239,
@@ -78,8 +78,8 @@
      "sell": 27.1019
     }
    },
-   "source": "@Ethioforexrate on X (rate card, 3 Dec 6:21 AM)",
-   "updatedAt": "2026-12-03T06:21:00+03:00"
+   "source": "@Ethioforexrate on X (rate card, 4 Dec 4:49 AM)",
+   "updatedAt": "2026-12-04T04:49:00+03:00"
   }
  }
 }
