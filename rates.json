@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 8 Dec)",
-     "updatedAt": "2026-12-08T09:53:00+03:00"
+     "updatedAt": "2026-12-08T21:11:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -146,6 +146,10 @@
        "buy": 26,
        "sell": 26.52
       },
+      "EUR": {
+       "buy": 196,
+       "sell": 199.92
+      },
       "GBP": {
        "buy": 238,
        "sell": 242.76
@@ -159,8 +163,8 @@
        "sell": 188.7
       }
      },
-     "source": "globalforexet.com (applicable 7 Dec; selling excl. 2% fee + VAT) (STALE: dated 7 Dec)",
-     "updatedAt": "2026-12-08T09:53:00+03:00"
+     "source": "globalforexet.com (applicable 8 Dec; selling excl. 2% fee + VAT)",
+     "updatedAt": "2026-12-08T21:11:00+03:00"
     },
     "haron": {
      "rates": {
@@ -236,7 +240,7 @@
       }
      },
      "source": "roohaforex.net (applicable 8 Dec; selling excl. 0.5% fee)",
-     "updatedAt": "2026-12-08T09:53:00+03:00"
+     "updatedAt": "2026-12-08T21:11:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,17 +274,45 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 8 Dec)",
-     "updatedAt": "2026-12-08T09:53:00+03:00"
+     "updatedAt": "2026-12-08T21:11:00+03:00"
     },
     "walia": {
      "rates": {
+      "AED": {
+       "buy": 50,
+       "sell": 51
+      },
+      "CAD": {
+       "buy": 125,
+       "sell": 127.5
+      },
+      "CHF": {
+       "buy": 215,
+       "sell": 219.3
+      },
+      "CNY": {
+       "buy": 27,
+       "sell": 27.54
+      },
+      "EUR": {
+       "buy": 199,
+       "sell": 202.98
+      },
+      "GBP": {
+       "buy": 237,
+       "sell": 241.74
+      },
+      "SAR": {
+       "buy": 48.5,
+       "sell": 49.47
+      },
       "USD": {
        "buy": 185,
        "sell": 188.7
       }
      },
      "source": "waliaforexet.com, Head Office (effective 8 Dec; 1.4% service charge not included)",
-     "updatedAt": "2026-12-08T09:53:00+03:00"
+     "updatedAt": "2026-12-08T21:11:00+03:00"
     }
    }
   },
