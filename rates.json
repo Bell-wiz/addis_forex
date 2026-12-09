@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 9 Dec)",
-     "updatedAt": "2026-12-09T09:51:00+03:00"
+     "updatedAt": "2026-12-09T23:45:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -160,7 +160,7 @@
       }
      },
      "source": "globalforexet.com (applicable 9 Dec; selling excl. 2% fee + VAT)",
-     "updatedAt": "2026-12-09T09:51:00+03:00"
+     "updatedAt": "2026-12-09T23:45:00+03:00"
     },
     "haron": {
      "rates": {
@@ -197,8 +197,8 @@
        "sell": 187.68
       }
      },
-     "source": "haronforex.com (last updated 8 Dec 09:04) (STALE: dated 8 Dec)",
-     "updatedAt": "2026-12-08T09:04:51+03:00"
+     "source": "haronforex.com (last updated 9 Dec 10:59)",
+     "updatedAt": "2026-12-09T10:59:12+03:00"
     },
     "rooha": {
      "rates": {
@@ -236,7 +236,7 @@
       }
      },
      "source": "roohaforex.net (applicable 9 Dec; selling excl. 0.5% fee)",
-     "updatedAt": "2026-12-09T09:51:00+03:00"
+     "updatedAt": "2026-12-09T23:45:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,7 +270,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 9 Dec)",
-     "updatedAt": "2026-12-09T09:51:00+03:00"
+     "updatedAt": "2026-12-09T23:45:00+03:00"
     },
     "walia": {
      "rates": {
@@ -308,7 +308,7 @@
       }
      },
      "source": "waliaforexet.com, Head Office (effective 9 Dec; 1.4% service charge not included)",
-     "updatedAt": "2026-12-09T09:51:00+03:00"
+     "updatedAt": "2026-12-09T23:45:00+03:00"
     }
    }
   },
