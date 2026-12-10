@@ -3,16 +3,16 @@
   {
    "date": "2026-12-10",
    "nbe": {
-    "AED": 44.1888,
-    "CAD": 113.8955,
-    "CHF": 190.0257,
-    "CNY": 24.3224,
-    "EUR": 176.2913,
-    "GBP": 210.8127,
-    "SAR": 43.2273,
-    "USD": 161.4935
+    "AED": 43.9946,
+    "CAD": 113.5189,
+    "CHF": 189.1449,
+    "CNY": 24.2142,
+    "EUR": 175.9237,
+    "GBP": 210.9436,
+    "SAR": 43.0386,
+    "USD": 160.8014
    },
-   "nbeSource": "STALE: NBE daily indicative rates for 9 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED (NBE had not published a rate for this day when read); STALE: GBP, SAR, CNY, CAD, CHF for 9 Dec from bina.et's copy of the NBE table",
+   "nbeSource": "NBE daily indicative rates for 10 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED; GBP, SAR, CNY, CAD, CHF for 10 Dec from bina.et's copy of the NBE table",
    "quotes": {
     "ammann": {
      "rates": {
@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 10 Dec)",
-     "updatedAt": "2026-12-10T02:40:00+03:00"
+     "updatedAt": "2026-12-10T09:52:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -160,7 +160,7 @@
       }
      },
      "source": "globalforexet.com (applicable 9 Dec; selling excl. 2% fee + VAT) (STALE: dated 9 Dec)",
-     "updatedAt": "2026-12-10T02:40:00+03:00"
+     "updatedAt": "2026-12-10T09:52:00+03:00"
     },
     "haron": {
      "rates": {
@@ -235,8 +235,8 @@
        "sell": 188.7306
       }
      },
-     "source": "roohaforex.net (applicable 9 Dec; selling excl. 0.5% fee) (STALE: dated 9 Dec)",
-     "updatedAt": "2026-12-10T02:40:00+03:00"
+     "source": "roohaforex.net (applicable 10 Dec; selling excl. 0.5% fee)",
+     "updatedAt": "2026-12-10T09:52:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,7 +270,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 10 Dec)",
-     "updatedAt": "2026-12-10T02:40:00+03:00"
+     "updatedAt": "2026-12-10T09:52:00+03:00"
     },
     "walia": {
      "rates": {
