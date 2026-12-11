@@ -3,16 +3,16 @@
   {
    "date": "2026-12-11",
    "nbe": {
-    "AED": 43.9946,
-    "CAD": 113.5189,
-    "CHF": 189.1449,
-    "CNY": 24.2142,
-    "EUR": 175.9237,
-    "GBP": 210.9436,
-    "SAR": 43.0386,
-    "USD": 160.8014
+    "AED": 44.1883,
+    "CAD": 112.7781,
+    "CHF": 188.0419,
+    "CNY": 24.2984,
+    "EUR": 175.1855,
+    "GBP": 210.096,
+    "SAR": 43.2233,
+    "USD": 161.4915
    },
-   "nbeSource": "STALE: NBE daily indicative rates for 10 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED (NBE had not published a rate for this day when read); STALE: GBP, SAR, CNY, CAD, CHF for 10 Dec from bina.et's copy of the NBE table",
+   "nbeSource": "NBE daily indicative rates for 11 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED; GBP, SAR, CNY, CAD, CHF for 11 Dec from bina.et's copy of the NBE table",
    "quotes": {
     "dbh": {
      "rates": {
@@ -50,7 +50,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 11 Dec)",
-     "updatedAt": "2026-12-11T02:58:00+03:00"
+     "updatedAt": "2026-12-11T04:54:00+03:00"
     },
     "global": {
      "rates": {
@@ -84,7 +84,7 @@
       }
      },
      "source": "globalforexet.com (applicable 10 Dec; selling excl. 2% fee + VAT) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T02:58:00+03:00"
+     "updatedAt": "2026-12-11T04:54:00+03:00"
     },
     "haron": {
      "rates": {
@@ -160,7 +160,7 @@
       }
      },
      "source": "roohaforex.net (applicable 10 Dec; selling excl. 0.5% fee) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T02:58:00+03:00"
+     "updatedAt": "2026-12-11T04:54:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -194,7 +194,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 11 Dec)",
-     "updatedAt": "2026-12-11T02:58:00+03:00"
+     "updatedAt": "2026-12-11T04:54:00+03:00"
     },
     "walia": {
      "rates": {
@@ -232,7 +232,7 @@
       }
      },
      "source": "waliaforexet.com, Head Office (effective 10 Dec; 1.4% service charge not included) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T02:58:00+03:00"
+     "updatedAt": "2026-12-11T04:54:00+03:00"
     }
    }
   },
