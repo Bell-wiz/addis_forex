@@ -45,12 +45,12 @@
        "sell": 48.96
       },
       "USD": {
-       "buy": 185.5,
-       "sell": 189.21
+       "buy": 185,
+       "sell": 188.7
       }
      },
-     "source": "ammannforexbureau.com, Beherawi branch (rates effective 11 Dec)",
-     "updatedAt": "2026-12-11T09:55:00+03:00"
+     "source": "ammannforexbureau.com, Beherawi branch (rates effective 11 Dec 2026)",
+     "updatedAt": "2026-12-11T14:55:00+03:00"
     },
     "dbh": {
      "rates": {
