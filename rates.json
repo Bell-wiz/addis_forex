@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 11 Dec)",
-     "updatedAt": "2026-12-11T04:54:00+03:00"
+     "updatedAt": "2026-12-11T09:51:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -159,8 +159,8 @@
        "sell": 188.7
       }
      },
-     "source": "globalforexet.com (applicable 10 Dec; selling excl. 2% fee + VAT) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T04:54:00+03:00"
+     "source": "globalforexet.com (applicable 11 Dec; selling excl. 2% fee + VAT)",
+     "updatedAt": "2026-12-11T09:51:00+03:00"
     },
     "haron": {
      "rates": {
@@ -219,24 +219,24 @@
        "sell": 26.8566
       },
       "EUR": {
-       "buy": 198,
-       "sell": 201.96
+       "buy": 198.05,
+       "sell": 202.011
       },
       "GBP": {
-       "buy": 238.01,
-       "sell": 242.7702
+       "buy": 238.03,
+       "sell": 242.7906
       },
       "SAR": {
        "buy": 48.22,
        "sell": 49.1844
       },
       "USD": {
-       "buy": 185.03,
-       "sell": 188.7306
+       "buy": 185.02,
+       "sell": 188.7204
       }
      },
-     "source": "roohaforex.net (applicable 10 Dec; selling excl. 0.5% fee) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T04:54:00+03:00"
+     "source": "roohaforex.net (applicable 11 Dec; selling excl. 0.5% fee)",
+     "updatedAt": "2026-12-11T09:51:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,7 +270,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 11 Dec)",
-     "updatedAt": "2026-12-11T04:54:00+03:00"
+     "updatedAt": "2026-12-11T09:51:00+03:00"
     },
     "walia": {
      "rates": {
@@ -283,8 +283,8 @@
        "sell": 127.5
       },
       "CHF": {
-       "buy": 212.5,
-       "sell": 216.75
+       "buy": 212,
+       "sell": 216.24
       },
       "CNY": {
        "buy": 27,
@@ -307,8 +307,8 @@
        "sell": 188.7
       }
      },
-     "source": "waliaforexet.com, Head Office (effective 10 Dec; 1.4% service charge not included) (STALE: dated 10 Dec)",
-     "updatedAt": "2026-12-11T04:54:00+03:00"
+     "source": "waliaforexet.com, Head Office (effective 11 Dec; 1.4% service charge not included)",
+     "updatedAt": "2026-12-11T09:51:00+03:00"
     }
    }
   },
