@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 12 Dec)",
-     "updatedAt": "2026-12-12T04:50:00+03:00"
+     "updatedAt": "2026-12-12T09:51:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -146,10 +146,6 @@
        "buy": 26,
        "sell": 26.52
       },
-      "EUR": {
-       "buy": 203.5,
-       "sell": 207.57
-      },
       "GBP": {
        "buy": 238,
        "sell": 242.76
@@ -159,12 +155,12 @@
        "sell": 48.96
       },
       "USD": {
-       "buy": 185,
-       "sell": 188.7
+       "buy": 184,
+       "sell": 187.68
       }
      },
-     "source": "globalforexet.com (applicable 11 Dec; selling excl. 2% fee + VAT) (STALE: dated 11 Dec)",
-     "updatedAt": "2026-12-12T04:50:00+03:00"
+     "source": "globalforexet.com (applicable 12 Dec; selling excl. 2% fee + VAT)",
+     "updatedAt": "2026-12-12T09:51:00+03:00"
     },
     "haron": {
      "rates": {
@@ -239,8 +235,8 @@
        "sell": 188.19
       }
      },
-     "source": "roohaforex.net (applicable 11 Dec; selling excl. 0.5% fee) (STALE: dated 11 Dec)",
-     "updatedAt": "2026-12-12T04:50:00+03:00"
+     "source": "roohaforex.net (applicable 12 Dec; selling excl. 0.5% fee)",
+     "updatedAt": "2026-12-12T09:51:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -274,7 +270,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 12 Dec)",
-     "updatedAt": "2026-12-12T03:24:00+03:00"
+     "updatedAt": "2026-12-12T09:51:00+03:00"
     },
     "walia": {
      "rates": {
@@ -287,8 +283,8 @@
        "sell": 127.5
       },
       "CHF": {
-       "buy": 212,
-       "sell": 216.24
+       "buy": 214,
+       "sell": 218.28
       },
       "CNY": {
        "buy": 27,
@@ -311,8 +307,8 @@
        "sell": 188.7
       }
      },
-     "source": "waliaforexet.com, Head Office (effective 11 Dec; 1.4% service charge not included) (STALE: dated 11 Dec)",
-     "updatedAt": "2026-12-12T04:50:00+03:00"
+     "source": "waliaforexet.com, Head Office (effective 12 Dec; 1.4% service charge not included)",
+     "updatedAt": "2026-12-12T09:51:00+03:00"
     }
    }
   },
