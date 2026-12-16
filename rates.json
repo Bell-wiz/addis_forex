@@ -4,10 +4,15 @@
    "date": "2026-12-16",
    "nbe": {
     "AED": 44.1999,
+    "CAD": 112.6542,
+    "CHF": 187.0389,
+    "CNY": 24.2287,
     "EUR": 174.7734,
+    "GBP": 208.5947,
+    "SAR": 43.2637,
     "USD": 161.5606
    },
-   "nbeSource": "NBE daily indicative rates for 16 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED",
+   "nbeSource": "NBE daily indicative rates for 16 Dec (weighted average) from api.nbe.gov.et: USD, EUR, AED; GBP, SAR, CNY, CAD, CHF for 16 Dec from bina.et's copy of the NBE table",
    "quotes": {
     "ammann": {
      "rates": {
@@ -83,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 16 Dec)",
-     "updatedAt": "2026-12-16T06:53:00+03:00"
+     "updatedAt": "2026-12-16T09:53:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -154,8 +159,8 @@
        "sell": 187.68
       }
      },
-     "source": "globalforexet.com (applicable 15 Dec; selling excl. 2% fee + VAT) (STALE: dated 15 Dec)",
-     "updatedAt": "2026-12-16T06:53:00+03:00"
+     "source": "globalforexet.com (applicable 16 Dec; selling excl. 2% fee + VAT)",
+     "updatedAt": "2026-12-16T09:53:00+03:00"
     },
     "haron": {
      "rates": {
@@ -198,12 +203,12 @@
     "rooha": {
      "rates": {
       "AED": {
-       "buy": 49.27,
-       "sell": 50.2554
+       "buy": 49.28,
+       "sell": 50.2656
       },
       "CAD": {
-       "buy": 124.33,
-       "sell": 126.8166
+       "buy": 124.34,
+       "sell": 126.8268
       },
       "CHF": {
        "buy": 213.25,
@@ -214,24 +219,24 @@
        "sell": 26.8464
       },
       "EUR": {
-       "buy": 198.28,
-       "sell": 202.2456
+       "buy": 199.28,
+       "sell": 203.2656
       },
       "GBP": {
-       "buy": 238.55,
-       "sell": 243.321
+       "buy": 238.51,
+       "sell": 243.2802
       },
       "SAR": {
-       "buy": 48.1,
-       "sell": 49.062
+       "buy": 48.11,
+       "sell": 49.0722
       },
       "USD": {
-       "buy": 184.55,
-       "sell": 188.241
+       "buy": 184.65,
+       "sell": 188.343
       }
      },
-     "source": "roohaforex.net (applicable 15 Dec; selling excl. 0.5% fee) (STALE: dated 15 Dec)",
-     "updatedAt": "2026-12-16T06:53:00+03:00"
+     "source": "roohaforex.net (applicable 16 Dec; selling excl. 0.5% fee)",
+     "updatedAt": "2026-12-16T09:53:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -265,7 +270,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 16 Dec)",
-     "updatedAt": "2026-12-16T06:53:00+03:00"
+     "updatedAt": "2026-12-16T09:53:00+03:00"
     },
     "walia": {
      "rates": {
@@ -303,7 +308,7 @@
       }
      },
      "source": "waliaforexet.com, Head Office (effective 15 Dec; 1.2% service charge not included) (STALE: dated 15 Dec)",
-     "updatedAt": "2026-12-16T06:53:00+03:00"
+     "updatedAt": "2026-12-16T09:53:00+03:00"
     }
    }
   },
