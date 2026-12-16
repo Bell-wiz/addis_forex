@@ -3,7 +3,7 @@
  "nbe": {
   "USD": 161.5606
  },
- "nbeFrom": "NBE indicative rate for 16 Dec 2026 via bina.et",
+ "nbeFrom": "NBE indicative rate (average) for 16 Dec 2026, as republished by bina.et",
  "quotes": {
   "ammann": {
    "rates": {
@@ -41,7 +41,7 @@
     }
    },
    "source": "ammannforexbureau.com, Beherawi branch (rates effective 16 Dec)",
-   "updatedAt": "2026-12-16T09:58:00+03:00"
+   "updatedAt": "2026-12-16T14:52:00+03:00"
   },
   "ethio": {
    "rates": {
@@ -49,13 +49,13 @@
      "buy": 183,
      "sell": 186.2025
     },
-    "GBP": {
-     "buy": 235,
-     "sell": 239.465
-    },
     "EUR": {
      "buy": 197,
      "sell": 200.546
+    },
+    "GBP": {
+     "buy": 235,
+     "sell": 239.465
     },
     "CHF": {
      "buy": 213.6543,
