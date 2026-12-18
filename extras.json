@@ -1,9 +1,9 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "nbe": {
-  "USD": 161.4282
+  "USD": 161.5847
  },
- "nbeFrom": "NBE indicative rate (average) for 17 Dec 2026, as republished by bina.et",
+ "nbeFrom": "NBE indicative via bina.et",
  "quotes": {
   "ammann": {
    "rates": {
@@ -40,8 +40,8 @@
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com, Beherawi branch (rates effective 17 Dec)",
-   "updatedAt": "2026-12-17T09:52:00+03:00"
+   "source": "ammannforexbureau.com (Beherawi branch live board)",
+   "updatedAt": "2026-12-18T14:55:00+03:00"
   },
   "ethio": {
    "rates": {
