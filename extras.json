@@ -1,9 +1,5 @@
 {
- "date": "2026-12-18",
- "nbe": {
-  "USD": 161.5847
- },
- "nbeFrom": "NBE indicative via bina.et",
+ "date": "2026-12-19",
  "quotes": {
   "ammann": {
    "rates": {
@@ -32,16 +28,16 @@
      "sell": 51
     },
     "SAR": {
-     "buy": 48,
-     "sell": 48.96
+     "buy": 48.7,
+     "sell": 49.674
     },
     "CNY": {
      "buy": 26,
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com (Beherawi branch live board)",
-   "updatedAt": "2026-12-18T14:55:00+03:00"
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 19 Dec)",
+   "updatedAt": "2026-12-19T09:55:00+03:00"
   },
   "ethio": {
    "rates": {
