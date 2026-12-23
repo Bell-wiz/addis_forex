@@ -3,7 +3,7 @@
  "nbe": {
   "USD": 160.997
  },
- "nbeFrom": "NBE indicative rate for 23 Dec 2026, as republished by bina.et",
+ "nbeFrom": "NBE indicative rates via bina.et",
  "quotes": {
   "ammann": {
    "rates": {
@@ -49,13 +49,13 @@
      "buy": 184,
      "sell": 187.128
     },
-    "GBP": {
-     "buy": 236,
-     "sell": 240.484
-    },
     "EUR": {
      "buy": 198,
      "sell": 201.564
+    },
+    "GBP": {
+     "buy": 236,
+     "sell": 240.484
     },
     "CHF": {
      "buy": 213.6543,
