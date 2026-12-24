@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 24 Dec)",
-     "updatedAt": "2026-12-24T09:53:00+03:00"
+     "updatedAt": "2026-12-24T14:56:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -146,6 +146,10 @@
        "buy": 26,
        "sell": 26.52
       },
+      "EUR": {
+       "buy": 203,
+       "sell": 207.06
+      },
       "GBP": {
        "buy": 236,
        "sell": 240.72
@@ -160,7 +164,7 @@
       }
      },
      "source": "globalforexet.com (applicable 24 Dec; selling excl. 2% fee + VAT)",
-     "updatedAt": "2026-12-24T09:53:00+03:00"
+     "updatedAt": "2026-12-24T14:56:00+03:00"
     },
     "haron": {
      "rates": {
@@ -181,8 +185,8 @@
        "sell": 27.03
       },
       "EUR": {
-       "buy": 197.5,
-       "sell": 201.45
+       "buy": 207.5,
+       "sell": 211.65
       },
       "GBP": {
        "buy": 236,
@@ -197,8 +201,8 @@
        "sell": 187.17
       }
      },
-     "source": "haronforex.com (last updated 23 Dec 10:14) (STALE: dated 23 Dec)",
-     "updatedAt": "2026-12-23T10:14:12+03:00"
+     "source": "haronforex.com (last updated 24 Dec 14:52)",
+     "updatedAt": "2026-12-24T14:52:54+03:00"
     },
     "rooha": {
      "rates": {
@@ -236,7 +240,7 @@
       }
      },
      "source": "roohaforex.net (applicable 24 Dec; selling excl. 0.5% fee)",
-     "updatedAt": "2026-12-24T09:53:00+03:00"
+     "updatedAt": "2026-12-24T14:56:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -270,7 +274,7 @@
       }
      },
      "source": "taypayforexbureau.com (undated; read 24 Dec)",
-     "updatedAt": "2026-12-24T09:53:00+03:00"
+     "updatedAt": "2026-12-24T14:56:00+03:00"
     },
     "walia": {
      "rates": {
@@ -283,8 +287,8 @@
        "sell": 127.5
       },
       "CHF": {
-       "buy": 212,
-       "sell": 216.24
+       "buy": 209.5,
+       "sell": 213.69
       },
       "CNY": {
        "buy": 27,
@@ -308,7 +312,7 @@
       }
      },
      "source": "waliaforexet.com, Head Office (effective 24 Dec; 1% service charge not included)",
-     "updatedAt": "2026-12-24T09:53:00+03:00"
+     "updatedAt": "2026-12-24T14:56:00+03:00"
     }
    }
   },
