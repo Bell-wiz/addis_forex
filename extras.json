@@ -1,9 +1,9 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "nbe": {
-  "USD": 161.6363
+  "USD": 161.6046
  },
- "nbeFrom": "NBE daily indicative rates via bina.et",
+ "nbeFrom": "NBE indicative rate (25 Dec 2026), as republished by bina.et",
  "quotes": {
   "ammann": {
    "rates": {
@@ -40,22 +40,22 @@
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com, Beherawi branch",
-   "updatedAt": "2026-12-24T14:55:00+03:00"
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 25 Dec)",
+   "updatedAt": "2026-12-25T09:52:00+03:00"
   },
   "ethio": {
    "rates": {
     "USD": {
      "buy": 184,
-     "sell": 187.128
-    },
-    "EUR": {
-     "buy": 198,
-     "sell": 201.564
+     "sell": 186.944
     },
     "GBP": {
      "buy": 235,
      "sell": 239.465
+    },
+    "EUR": {
+     "buy": 198,
+     "sell": 201.564
     },
     "CHF": {
      "buy": 213.6543,
@@ -78,8 +78,8 @@
      "sell": 27.1608
     }
    },
-   "source": "@Ethioforexrate on X (rate card, 24 Dec 5:10 AM)",
-   "updatedAt": "2026-12-24T05:10:00+03:00"
+   "source": "@Ethioforexrate on X (rate card, 25 Dec 6:17 AM)",
+   "updatedAt": "2026-12-25T06:17:00+03:00"
   }
  }
 }
