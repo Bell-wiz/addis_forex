@@ -37,7 +37,7 @@
     }
    },
    "source": "ammannforexbureau.com, Beherawi branch (rates effective 26 Dec)",
-   "updatedAt": "2026-12-26T09:50:00+03:00"
+   "updatedAt": "2026-12-26T14:50:00+03:00"
   },
   "ethio": {
    "rates": {
@@ -45,13 +45,13 @@
      "buy": 184,
      "sell": 186.944
     },
-    "GBP": {
-     "buy": 235,
-     "sell": 239.465
-    },
     "EUR": {
      "buy": 198,
      "sell": 201.564
+    },
+    "GBP": {
+     "buy": 235,
+     "sell": 239.465
     },
     "CHF": {
      "buy": 213.6543,
