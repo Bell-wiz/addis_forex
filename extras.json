@@ -1,19 +1,23 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-28",
+ "nbe": {
+  "USD": 161.5481
+ },
+ "nbeFrom": "NBE indicative rates for 28 Dec 2026, as republished by bina.et",
  "quotes": {
   "ammann": {
    "rates": {
     "USD": {
-     "buy": 184,
-     "sell": 187.68
+     "buy": 183,
+     "sell": 186.66
     },
     "EUR": {
      "buy": 199,
      "sell": 202.98
     },
     "GBP": {
-     "buy": 237,
-     "sell": 241.74
+     "buy": 235.5,
+     "sell": 240.21
     },
     "CHF": {
      "buy": 214,
@@ -36,14 +40,26 @@
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com, Beherawi branch (rates effective 26 Dec)",
-   "updatedAt": "2026-12-26T14:50:00+03:00"
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 28 Dec)",
+   "updatedAt": "2026-12-28T09:52:00+03:00"
   },
   "ethio": {
    "rates": {
-    "USD": {
-     "buy": 184,
-     "sell": 186.944
+    "AED": {
+     "buy": 49.4987,
+     "sell": 50.4391
+    },
+    "CAD": {
+     "buy": 124.5,
+     "sell": 126.8655
+    },
+    "CHF": {
+     "buy": 213.6543,
+     "sell": 217.7137
+    },
+    "CNY": {
+     "buy": 26.6544,
+     "sell": 27.1608
     },
     "EUR": {
      "buy": 198,
@@ -53,28 +69,16 @@
      "buy": 235,
      "sell": 239.465
     },
-    "CHF": {
-     "buy": 213.6543,
-     "sell": 217.7137
-    },
-    "CAD": {
-     "buy": 124.5,
-     "sell": 126.8655
-    },
-    "AED": {
-     "buy": 49.4987,
-     "sell": 50.4391
-    },
     "SAR": {
      "buy": 48.2164,
      "sell": 49.1325
     },
-    "CNY": {
-     "buy": 26.6544,
-     "sell": 27.1608
+    "USD": {
+     "buy": 184,
+     "sell": 186.944
     }
    },
-   "source": "@Ethioforexrate on X (rate card, 26 Dec 5:10 AM)",
+   "source": "@Ethioforexrate on X (rate card, 26 Dec 5:10 AM) (STALE: dated 26 Dec)",
    "updatedAt": "2026-12-26T05:10:00+03:00"
   }
  }
