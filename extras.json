@@ -1,15 +1,15 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "nbe": {
-  "USD": 161.6912
+  "USD": 161.62
  },
- "nbeFrom": "NBE indicative via bina.et (Tue 29 Dec 2026)",
+ "nbeFrom": "NBE indicative via bina.et",
  "quotes": {
   "ammann": {
    "rates": {
     "USD": {
-     "buy": 184,
-     "sell": 187.68
+     "buy": 183,
+     "sell": 186.66
     },
     "EUR": {
      "buy": 199,
@@ -20,8 +20,8 @@
      "sell": 239.7
     },
     "CHF": {
-     "buy": 214,
-     "sell": 218.28
+     "buy": 213,
+     "sell": 217.26
     },
     "CAD": {
      "buy": 124,
@@ -40,8 +40,8 @@
      "sell": 26.52
     }
    },
-   "source": "ammannforexbureau.com, Beherawi branch (rates effective 29 Dec)",
-   "updatedAt": "2026-12-29T09:52:00+03:00"
+   "source": "ammannforexbureau.com, Beherawi branch (rates effective 30 Dec)",
+   "updatedAt": "2026-12-30T09:49:00+03:00"
   },
   "ethio": {
    "rates": {
