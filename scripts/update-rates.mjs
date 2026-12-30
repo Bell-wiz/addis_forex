@@ -146,7 +146,7 @@ async function readAmmann(browser) {
 
 // bina.et republishes NBE's full indicative table (the NBE API gives only USD, EUR, AED).
 async function readBinaNbe(browser) {
-  return withPage(browser, 'https://bina.et/exchange-rate-ethiopia', ({ status, text }) => {
+  return withPage(browser, 'https://bina.et/exchange-rate-ethiopia', async ({ page, status, text }) => {
     if (status >= 400) throw new Error(`HTTP ${status}`);
     const m = text.match(/rates dated\s+\w+,\s+(\d{1,2})\s+(\w+)\s+(\d{4})/i);
     if (!m) throw new Error('date not found');
@@ -155,7 +155,14 @@ async function readBinaNbe(browser) {
     const date = `${m[3]}-${String(mon).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
     if (!usable(date)) throw new Error(`dated ${date}, too old`);
     const nbe = {};
-    for (const line of text.split('\n')) {
+    // Read the table cell by cell: the currency name now sits on its own line inside the
+    // first cell, which split the row in the page text. Fall back to the text if that fails.
+    const rows = await page.$$eval('table tr', trs => trs.map(tr => [...tr.querySelectorAll('td')].map(td => td.innerText.trim()))).catch(() => []);
+    for (const cells of rows) {
+      const code = (cells[0] || '').split(/\s+/)[0];
+      if (cells.length >= 4 && CCYS.includes(code) && !nbe[code]) { const v = num(cells[3]); if (v) nbe[code] = v; }
+    }
+    if (!Object.keys(nbe).length) for (const line of text.split('\n')) {
       const cells = line.split('\t').map(x => x.trim());
       const code = (cells[0] || '').split(/\s+/)[0];
       if (cells.length >= 4 && CCYS.includes(code) && !nbe[code]) { const v = num(cells[3]); if (v) nbe[code] = v; }
