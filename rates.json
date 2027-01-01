@@ -63,8 +63,8 @@
        "sell": 124.5625
       },
       "CHF": {
-       "buy": 214.7501,
-       "sell": 219.0451
+       "buy": 213.0501,
+       "sell": 217.3111
       },
       "CNY": {
        "buy": 26.0501,
@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 1 Jan)",
-     "updatedAt": "2027-01-01T09:52:00+03:00"
+     "updatedAt": "2027-01-01T14:51:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -160,7 +160,7 @@
       }
      },
      "source": "globalforexet.com (applicable 1 Jan; selling excl. 2% fee + VAT)",
-     "updatedAt": "2027-01-01T09:52:00+03:00"
+     "updatedAt": "2027-01-01T14:51:00+03:00"
     },
     "haron": {
      "rates": {
@@ -236,7 +236,7 @@
       }
      },
      "source": "roohaforex.net (applicable 1 Jan; selling excl. 0.5% fee)",
-     "updatedAt": "2027-01-01T09:52:00+03:00"
+     "updatedAt": "2027-01-01T14:51:00+03:00"
     },
     "taypay": {
      "rates": {
@@ -265,12 +265,12 @@
        "sell": 47.9399
       },
       "USD": {
-       "buy": 182.9998,
-       "sell": 186.6598
+       "buy": 183.4999,
+       "sell": 187.1699
       }
      },
      "source": "taypayforexbureau.com (undated; read 1 Jan)",
-     "updatedAt": "2027-01-01T09:52:00+03:00"
+     "updatedAt": "2027-01-01T14:51:00+03:00"
     },
     "walia": {
      "rates": {
@@ -308,7 +308,7 @@
       }
      },
      "source": "waliaforexet.com, Head Office (effective 1 Jan; 0.6% service charge not included)",
-     "updatedAt": "2027-01-01T09:52:00+03:00"
+     "updatedAt": "2027-01-01T14:51:00+03:00"
     }
    }
   },
