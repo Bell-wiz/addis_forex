@@ -88,7 +88,7 @@
       }
      },
      "source": "dbhforex.com, Main branch (site: last updated 2 Jan)",
-     "updatedAt": "2027-01-02T09:52:00+03:00"
+     "updatedAt": "2027-01-02T14:50:00+03:00"
     },
     "ethio": {
      "rates": {
@@ -146,10 +146,6 @@
        "buy": 26,
        "sell": 26.52
       },
-      "EUR": {
-       "buy": 199,
-       "sell": 202.98
-      },
       "GBP": {
        "buy": 235,
        "sell": 239.7
@@ -163,8 +159,8 @@
        "sell": 187.68
       }
      },
-     "source": "globalforexet.com (applicable 1 Jan; selling excl. 2% fee + VAT) (STALE: dated 1 Jan)",
-     "updatedAt": "2027-01-02T09:52:00+03:00"
+     "source": "globalforexet.com (applicable 2 Jan; selling excl. 2% fee + VAT)",
+     "updatedAt": "2027-01-02T14:50:00+03:00"
     },
     "haron": {
      "rates": {
@@ -240,7 +236,41 @@
       }
      },
      "source": "roohaforex.net (applicable 2 Jan; selling excl. 0.5% fee)",
-     "updatedAt": "2027-01-02T09:52:00+03:00"
+     "updatedAt": "2027-01-02T14:50:00+03:00"
+    },
+    "taypay": {
+     "rates": {
+      "AED": {
+       "buy": 48.9999,
+       "sell": 49.9799
+      },
+      "CHF": {
+       "buy": 213.9999,
+       "sell": 218.2799
+      },
+      "CNY": {
+       "buy": 25.9999,
+       "sell": 26.5199
+      },
+      "EUR": {
+       "buy": 198.9999,
+       "sell": 202.9799
+      },
+      "GBP": {
+       "buy": 234.9999,
+       "sell": 239.6999
+      },
+      "SAR": {
+       "buy": 46.9999,
+       "sell": 47.9399
+      },
+      "USD": {
+       "buy": 183.4999,
+       "sell": 187.1699
+      }
+     },
+     "source": "taypayforexbureau.com (undated; read 2 Jan)",
+     "updatedAt": "2027-01-02T14:50:00+03:00"
     },
     "walia": {
      "rates": {
@@ -249,12 +279,12 @@
        "sell": 51
       },
       "CAD": {
-       "buy": 125,
-       "sell": 127.5
+       "buy": 124,
+       "sell": 126.48
       },
       "CHF": {
-       "buy": 213,
-       "sell": 217.26
+       "buy": 212,
+       "sell": 216.24
       },
       "CNY": {
        "buy": 27,
@@ -265,8 +295,8 @@
        "sell": 202.98
       },
       "GBP": {
-       "buy": 234,
-       "sell": 238.68
+       "buy": 233,
+       "sell": 237.66
       },
       "SAR": {
        "buy": 48.7,
@@ -277,8 +307,8 @@
        "sell": 187.68
       }
      },
-     "source": "waliaforexet.com, Head Office (effective 1 Jan; 0.6% service charge not included) (STALE: dated 1 Jan)",
-     "updatedAt": "2027-01-02T09:52:00+03:00"
+     "source": "waliaforexet.com, Head Office (effective 2 Jan; 0.9% service charge not included)",
+     "updatedAt": "2027-01-02T14:50:00+03:00"
     }
    }
   },
